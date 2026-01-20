@@ -1,0 +1,23 @@
+# Core
+streamlit>=1.20.0
+
+# Data + numeric
+numpy>=1.24
+pandas>=1.5
+
+# Embeddings / semantic search
+sentence-transformers>=2.2.2
+
+# Vector index (may be platform-sensitive)
+faiss-cpu>=1.7.4
+
+# Optional: LLM support
+transformers>=4.30.0
+torch>=2.0.0
+
+# Utilities (occasionally required by transformers/sentence-transformers)
+tokenizers>=0.13.2
+protobuf>=3.20.0
+
+# Pin a reasonable requests version for downloads
+requests>=2.28
